@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "0.1",
+  "dataVersion": "T1.1",
+  "categories": [
+    {
+      "id": "tshirt",
+      "name": {
+        "it": "Magliette",
+        "en": "T-shirts"
+      }
+    },
+    {
+      "id": "sweater",
+      "name": {
+        "it": "Maglioni",
+        "en": "Sweaters"
+      }
+    },
+    {
+      "id": "jeans",
+      "name": {
+        "it": "Jeans",
+        "en": "Jeans"
+      }
+    }
+  ]
+}

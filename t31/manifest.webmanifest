@@ -1,0 +1,11 @@
+{
+  "name": "FILO T3.1",
+  "short_name": "FILO T3.1",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f5ee",
+  "theme_color": "#173c36",
+  "icons": [{"src":"filo-180.png","sizes":"180x180","type":"image/png"}]
+}
