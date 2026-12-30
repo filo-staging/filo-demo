@@ -18,21 +18,30 @@ button{min-width:44px}
 button[type=submit]{width:100%;background:#12594b;color:white}
 .row,.pair,details,button[type=submit]{margin:.6rem 0}
 h1{font-size:1.55rem}h2{font-size:1.15rem}
-#result{padding-bottom:2rem} #result h2{margin-bottom:.35rem} #result p{margin:.45rem 0} ul{padding-left:1.2rem} li+li{margin-top:.5rem}
+#result h2{margin-bottom:.35rem} #result p{margin:.45rem 0} ul{padding-left:1.2rem} li+li{margin-top:.5rem}
 article{border-top:1px solid #abc2ba}
 [role=alert]{color:#932900}
+#result{background:white;border:1px solid #abc2ba;border-radius:1rem;padding:1rem;margin-top:1.2rem}
+#result h1{margin:0;font-size:1.35rem}
+#result h2{margin-top:1rem}
+#result button{margin-top:.7rem;width:100%}
+.bar{display:flex;height:.65rem;background:repeating-linear-gradient(45deg,#eee 0 3px,#ccc 3px 5px);border-radius:.3rem;overflow:hidden;margin:.6rem 0}
+.key{display:inline-block;width:.7rem;height:.7rem;margin-right:.45rem;border-radius:.15rem}
+.note{border-left:3px solid #abc2ba;padding-left:.6rem}
+#result ul{margin:.5rem 0}
 </style>
 <header><strong>FILO · T3.1</strong><small id="network">Preparazione offline…</small></header>
-<form autocomplete="off">
+<form tabindex="-1" autocomplete="off">
 <h1>Leggi il capo</h1>
 <div class="pair"><label>Capo<select id="category" required><option value="">Scegli</option></select></label>
 <label>Sezione<select id="part"><option>Unica</option><option>Esterno</option><option>Fodera</option><option>Imbottitura</option><option>Altra</option></select></label></div>
-<small>Cambiare sezione svuota le righe. Lascia vuoti i dati che mancano.</small>
+<small>Le sezioni restano separate finché non chiudi o ricarichi la pagina. Lascia vuoti i dati che mancano.</small>
 <div id="rows"></div><datalist id="names"></datalist>
 <button type="button" id="add">+ Fibra</button>
 <div class="pair"><label>Prezzo (€)<input id="price" inputmode="decimal" placeholder="Facoltativo"></label>
 <label>Uso<select id="use"><option value="">Facoltativo</option><option value="skin">Sulla pelle</option><option value="movement">Movimento</option><option value="daily">Quotidiano</option></select></label></div>
-<button type="submit" disabled>Confermo e leggo la scheda</button>
+<p>Selezionando “Analizza il capo” confermi i dati della sezione scelta.</p>
+<button type="submit" disabled>Analizza il capo</button>
 </form>
 <p role="alert" id="error">Caricamento dei materiali…</p>
 <section hidden tabindex="-1" id="result"></section>

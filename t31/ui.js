@@ -1,4 +1,4 @@
-import { selectCard } from './card.js'
+import { selectCard, materialNote, sectionSwitcher, compositionLabel } from './card.js'
 import { evaluate } from './evaluate.js'
 const get = id => document.getElementById(id)
 const form = document.querySelector('form')
@@ -31,20 +31,52 @@ function addRow() {
   remove.onclick = () => { row.remove(); clear() }
   return label
 }
+function color(index) {
+  return ['#41668a','#9973a5','#af8455','#547f89','#635880','#857669'][index % 6]
+}
 function render(r, db) {
   result.replaceChildren()
   const line = text => append(result,'p',text)
   const card = selectCard(r, get('category').value, get('use').value)
   const price = r.cents === null ? '' : ' · ' + (r.cents/100).toLocaleString('it-IT',{style:'currency',currency:'EUR'})
-  append(result,'h2',get('category').selectedOptions[0].text + price)
-  line(r.section + ' · ' + r.status + (card.gaps.length ? ' · Copertura limitata' : ''))
-  if (r.composition.length) line(r.composition.map(row =>
-    (row.percent === null ? 'Quota ignota' : row.percent.toLocaleString('it-IT') + '%') +
-    ' ' + row.rawLabel + (row.id ? '' : ' (non riconosciuta)')).join(' · '))
-  if (card.gaps.length) line('Senza nota applicabile per ' + card.gaps.join(', ') + '.')
+  const category = get('category')
+  const name = {tshirt:'Maglietta',sweater:'Maglione'}[category.value] ?? category.selectedOptions[0].text
+  append(result,'h1',name + price)
+  const section = r.section === 'Unica' ? '' : r.section + ' · '
+  if (r.status === 'Completa') line(section + compositionLabel(r.composition))
+  else if (section) line(r.section)
+  if (r.total > 0) {
+    const bar = append(result,'div')
+    bar.className = 'bar'
+    bar.setAttribute('aria-hidden','true')
+    for (const [i,row] of r.composition.entries()) {
+      if (!row.percent) continue
+      const segment = append(bar,'span')
+      segment.style.width = row.percent + '%'
+      segment.style.background = color(i)
+    }
+  }
+  for (const [i,row] of r.composition.entries()) {
+    const item = line('')
+    if (row.percent > 0) {
+      const key = append(item,'span')
+      key.className = 'key'
+      key.style.background = color(i)
+    }
+    const percent = row.percent === null ? 'Quota mancante' : row.percent.toLocaleString('it-IT') + '%'
+    item.append(percent + ' ' + row.rawLabel)
+    if (materialNote(row)) append(item,'small',' · ' + materialNote(row))
+  }
+  if (card.gaps.length && card.ids.length) line('Informazioni disponibili solo per alcuni materiali. Senza note per ' + card.gaps.join(', ') + '.')
   append(result,'h2',card.message)
+  for (const [label,text] of card.materials ?? []) {
+    const block = line('')
+    block.className = 'note'
+    append(block,'strong',label)
+    block.append(' · ' + text)
+  }
   line(card.limit)
-  if (card.checks.length) append(result,'strong','Da verificare')
+  if (card.checks.length) append(result,'h2','Controlli per il capo e l’uso')
   const list = append(result,'ul')
   for (const check of card.checks) append(list,'li',check)
   const details = append(result,'details')
@@ -66,6 +98,13 @@ function render(r, db) {
       append(article,'small',ref.locator)
     }
   }
+  const edit = append(result,'button','Modifica dati')
+  edit.type = 'button'
+  edit.onclick = () => {
+    clear()
+    form.focus()
+    form.scrollIntoView()
+  }
   result.hidden = false
   result.focus()
   result.scrollIntoView()
@@ -83,9 +122,13 @@ try {
   addRow()
   get('add').onclick = () => addRow().focus()
   form.oninput = clear
+  // Keep the original inputs, including incomplete rows, only in this page.
+  const switchSection = sectionSwitcher(get('part').value)
   get('part').onchange = () => {
-    get('rows').replaceChildren()
-    addRow()
+    clear()
+    const rows = get('rows')
+    rows.replaceChildren(...switchSection(get('part').value, rows.children))
+    if (!rows.childElementCount) addRow()
   }
   form.onsubmit = event => {
     event.preventDefault()
@@ -114,7 +157,7 @@ try {
 } catch { get('network').textContent = 'Offline non disponibile' }
 
 async function verifyCache(registration) {
-  const cache = await caches.open('filo-t31:' + registration.scope + ':v2')
+  const cache = await caches.open('filo-t31:' + registration.scope + ':v3')
   for (const file of ['index.html','manifest.webmanifest','filo-180.png','ui.js','evaluate.js', 'card.js',
     'categories.json','claims.json','fibers.json','sources.json']) {
     if (!await cache.match(new URL(file, registration.scope))) throw Error()

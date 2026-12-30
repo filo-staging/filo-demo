@@ -1,6 +1,6 @@
 const scope = self.registration.scope
 const prefix = 'filo-t31:' + scope + ':'
-const version = prefix + 'v2'
+const version = prefix + 'v3'
 const assets = [
   'index.html', 'manifest.webmanifest', 'filo-180.png', 'ui.js', 'evaluate.js', 'card.js', 'categories.json', 'claims.json', 'fibers.json', 'sources.json'
 ].map(path => new URL(path, scope).href)
