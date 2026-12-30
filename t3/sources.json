@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "0.1",
+  "dataVersion": "T1.2",
+  "sources": [
+    {
+      "id": "eu",
+      "title": "Regolamento (UE) n. 1007/2011",
+      "author": "Parlamento europeo e Consiglio",
+      "year": 2011,
+      "url": "https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32011R1007",
+      "accessedOn": "2026-12-29",
+      "license": "EUR-Lex, riuso degli atti consentito salvo eccezioni (decisione 2011/833/UE)",
+      "access": "Allegato I, voce 43 riscontrata nel testo indicizzato IT/EN. Esclusi i tassi convenzionali.",
+      "licenseUrl": "https://eur-lex.europa.eu/content/legal-notice/legal-notice.html?locale=en"
+    },
+    {
+      "id": "durability",
+      "title": "A framework for measuring physical garment durability",
+      "author": "Yue Guo et al.",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.clrc.2024.100245",
+      "accessedOn": "2026-12-29",
+      "license": "CC BY 4.0",
+      "access": "Abstract accessibile. Durabilità di magliette e jeans, nessuna classifica importata."
+    },
+    {
+      "id": "comfort",
+      "title": "Clothing Thermophysiological Comfort: A Textile Science Perspective",
+      "author": "Md Rashedul Islam et al.",
+      "year": 2023,
+      "url": "https://www.mdpi.com/2673-7248/3/4/24",
+      "accessedOn": "2026-12-29",
+      "license": "CC BY 4.0",
+      "access": "Testo aperto, §§4.3.1 e 5.1. Verificata anche la fonte primaria [164] di Adamu e Gao."
+    },
+    {
+      "id": "jrc",
+      "title": "Preparatory study on textiles for product policy instruments — Summary of working document on the 3rd milestone",
+      "author": "European Commission JRC",
+      "year": 2025,
+      "url": "https://susproc.jrc.ec.europa.eu/product-bureau/sites/default/files/2025-12/Textile-Prep-Study_3rd-Milestone_SUM_20251212.pdf",
+      "accessedOn": "2026-12-29",
+      "license": "unknown",
+      "access": "Servizio indisponibile, solo estratti indicizzati. Contesto di politica di prodotto, nessun dato adottato."
+    },
+    {
+      "id": "uga",
+      "title": "Fiber Types",
+      "author": "University of Georgia Cooperative Extension",
+      "year": null,
+      "url": "https://site.extension.uga.edu/textiles/textile-basics/fiber-types/",
+      "accessedOn": "2026-12-29",
+      "license": "unknown",
+      "access": "Pagina accessibile. Fiber Blends and Combinations distingue strutture, generalizzazioni escluse."
+    },
+    {
+      "id": "knitting",
+      "title": "knitting-dataset v1",
+      "author": "Toufique Ahmed",
+      "year": 2025,
+      "url": "https://data.mendeley.com/datasets/vs2vjzkw5h/1",
+      "accessedOn": "2026-12-29",
+      "license": "CC BY 4.0",
+      "access": "Scheda accessibile, Description. Parametri di produzione a maglia, nessun download o uso predittivo."
+    },
+    {
+      "id": "plated",
+      "title": "Thermo-physiological properties of polyester–cotton plated fabrics in relation to fibre linear density and yarn type",
+      "author": "Y. Jhanji, D. Gupta, V. K. Kothari",
+      "year": 2015,
+      "url": "https://doi.org/10.1186/s40691-015-0041-x",
+      "accessedOn": "2026-12-29",
+      "license": "CC BY 4.0",
+      "access": "Testo aperto, risultati relativi ai campioni di maglia vanisé."
+    },
+    {
+      "id": "denim",
+      "title": "Low-bagging (growth) stretch denim yarn production by spinning optimization of cotton-wrapped dual-core elastane and T400 multifilament",
+      "author": "Md Abdur Rahim, Sadikur Rahman, Ahmed Jalal Uddin",
+      "year": 2023,
+      "url": "https://doi.org/10.1016/j.heliyon.2023.e13639",
+      "accessedOn": "2026-12-29",
+      "license": "CC BY-NC-ND 4.0",
+      "access": "Testo ScienceDirect consultato, §3.5, tabella 5 e §4. Solo sintesi fattuale del confronto fra filati.",
+      "alternateUrl": "https://www.sciencedirect.com/science/article/pii/S2405844023008460",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+    },
+    {
+      "id": "adamu",
+      "title": "Comfort related woven fabric transmission properties made of cotton and nylon",
+      "author": "B. F. Adamu, J. Gao",
+      "year": 2022,
+      "url": "https://doi.org/10.1186/s40691-021-00285-2",
+      "accessedOn": "2026-12-29",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "access": "Testo Springer indicizzato, risultati sul trasporto capillare e sulla permeabilità all’aria, conclusioni e licenza."
+    }
+  ]
+}

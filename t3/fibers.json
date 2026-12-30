@@ -1,0 +1,78 @@
+{
+  "schemaVersion": "0.1",
+  "dataVersion": "T1.1",
+  "fibers": [
+    {
+      "id": "cotton",
+      "name": {
+        "it": "cotone",
+        "en": "cotton"
+      },
+      "aliases": {
+        "it": [],
+        "en": []
+      }
+    },
+    {
+      "id": "wool",
+      "name": {
+        "it": "lana",
+        "en": "wool"
+      },
+      "aliases": {
+        "it": [],
+        "en": []
+      }
+    },
+    {
+      "id": "viscose",
+      "name": {
+        "it": "viscosa",
+        "en": "viscose"
+      },
+      "aliases": {
+        "it": [],
+        "en": []
+      }
+    },
+    {
+      "id": "polyester",
+      "name": {
+        "it": "poliestere",
+        "en": "polyester"
+      },
+      "aliases": {
+        "it": [],
+        "en": []
+      }
+    },
+    {
+      "id": "polyamide",
+      "name": {
+        "it": "poliammide",
+        "en": "polyamide"
+      },
+      "aliases": {
+        "it": [
+          "nylon"
+        ],
+        "en": [
+          "nylon"
+        ]
+      }
+    },
+    {
+      "id": "elastane",
+      "name": {
+        "it": "elastan",
+        "en": "elastane"
+      },
+      "aliases": {
+        "it": [],
+        "en": [
+          "spandex"
+        ]
+      }
+    }
+  ]
+}

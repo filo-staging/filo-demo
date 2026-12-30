@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="it">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="filo-180.png">
+<link rel="icon" href="filo-180.png">
+<title>FILO · Prova manuale</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:1rem;max-width:34rem;background:#f6f5ee;color:#173c36;font:1rem/1.45 system-ui;overflow-wrap:anywhere}
+header,.row,.pair{display:flex;align-items:center;gap:.45rem;justify-content:space-between}
+input,select,button,summary{font:inherit;color:inherit;padding:.6rem;border:1px solid #728982;border-radius:.65rem;background:white;min-height:44px}
+input,select,label{min-width:0;width:100%}
+.row input+input{max-width:4.7rem}
+button,summary{cursor:pointer;font-weight:600}
+button{min-width:44px}
+button[type=submit]{width:100%;background:#12594b;color:white}
+.row,.pair,details,button[type=submit]{margin:.6rem 0}
+h1{font-size:1.55rem}h2{font-size:1.15rem}
+article{border-top:1px solid #abc2ba}
+[role=alert]{color:#932900}
+</style>
+<header><strong>FILO · T3</strong><small id="network">Preparazione offline…</small></header>
+<form autocomplete="off">
+<h1>Leggi il capo</h1>
+<div class="pair"><label>Capo<select id="category" required><option value="">Scegli</option></select></label>
+<label>Sezione<select id="part"><option>Unica</option><option>Esterno</option><option>Fodera</option><option>Imbottitura</option><option>Altra</option></select></label></div>
+<small>Cambiare sezione svuota le righe. Lascia vuoti i dati che mancano.</small>
+<div id="rows"></div><datalist id="names"></datalist>
+<button type="button" id="add">+ Fibra</button>
+<div class="pair"><label>Prezzo (€)<input id="price" inputmode="decimal" placeholder="Facoltativo"></label>
+<label>Uso<select id="use"><option value="">Facoltativo</option><option value="skin">Sulla pelle</option><option value="movement">Movimento</option><option value="daily">Quotidiano</option></select></label></div>
+<button type="submit" disabled>Confermo e leggo la scheda</button>
+</form>
+<p role="alert" id="error">Caricamento dei materiali…</p>
+<section hidden tabindex="-1" id="result"></section>
+<script type="module" src="ui.js"></script>
+</html>

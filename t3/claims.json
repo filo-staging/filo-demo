@@ -1,0 +1,267 @@
+{
+  "schemaVersion": "0.1",
+  "dataVersion": "T1.3",
+  "claims": [
+    {
+      "id": "comfort-water-absorption",
+      "fiberIds": [
+        "cotton"
+      ],
+      "propertyId": "water-absorption",
+      "level": "fiber",
+      "evidenceType": "general",
+      "description": {
+        "it": "La cellulosa del cotone presenta gruppi che favoriscono l’assorbimento di acqua.",
+        "en": "Cotton cellulose contains groups that promote water absorption."
+      },
+      "conditions": {
+        "it": "Fibra a contatto con acqua.",
+        "en": "Fibre in contact with water."
+      },
+      "limitations": {
+        "it": "Non indica quanto rapidamente si asciughi un capo.",
+        "en": "Does not indicate how fast a garment dries."
+      },
+      "references": [
+        {
+          "sourceId": "comfort",
+          "locator": "§5.1 cotton, sentence on hydrophilic groups in cellulose immediately before the sentence citing [99,146]"
+        }
+      ],
+      "verificationStatus": "passage-checked"
+    },
+    {
+      "id": "comfort-vapour-sorption",
+      "fiberIds": [
+        "wool"
+      ],
+      "propertyId": "vapour-sorption",
+      "level": "fiber",
+      "evidenceType": "general",
+      "description": {
+        "it": "La lana può assorbire vapore acqueo.",
+        "en": "Wool can absorb water vapour."
+      },
+      "conditions": {
+        "it": "Scambio con aria umida.",
+        "en": "Exchange with humid air."
+      },
+      "limitations": {
+        "it": "Non misura il passaggio di aria attraverso la maglia.",
+        "en": "Does not measure air flow through the knit."
+      },
+      "references": [
+        {
+          "sourceId": "comfort",
+          "locator": "§5.1 wool, opening paragraph, sentence 2 on hygroscopic ability"
+        }
+      ],
+      "verificationStatus": "passage-checked"
+    },
+    {
+      "id": "comfort-viscose-water-absorption",
+      "fiberIds": [
+        "viscose"
+      ],
+      "propertyId": "moisture-absorption",
+      "level": "fiber",
+      "evidenceType": "general",
+      "description": {
+        "it": "La viscosa può assorbire umidità.",
+        "en": "Viscose can absorb moisture."
+      },
+      "conditions": {
+        "it": "Viscosa convenzionale, con assorbimento descritto in termini generali.",
+        "en": "Conventional viscose, with absorption described in general terms."
+      },
+      "limitations": {
+        "it": "Il passaggio non distingue acqua liquida e vapore né misura il tempo di asciugatura.",
+        "en": "The passage does not distinguish liquid water from vapour or measure drying time."
+      },
+      "references": [
+        {
+          "sourceId": "comfort",
+          "locator": "§5.1 viscose rayon [163,167]"
+        }
+      ],
+      "verificationStatus": "passage-checked"
+    },
+    {
+      "id": "comfort-wettability",
+      "fiberIds": [
+        "polyester"
+      ],
+      "propertyId": "wettability",
+      "level": "fiber",
+      "evidenceType": "general",
+      "description": {
+        "it": "La superficie del PET non modificato è idrofoba e si bagna con difficoltà a contatto con acqua liquida.",
+        "en": "Unmodified PET has a hydrophobic surface that is difficult to wet with liquid water."
+      },
+      "conditions": {
+        "it": "Fibra di polietilene tereftalato (PET) senza modifiche superficiali.",
+        "en": "Polyethylene terephthalate (PET) fibre without surface modifications."
+      },
+      "limitations": {
+        "it": "Il trasporto capillare di liquido dipende anche dalla geometria delle fibre, dalla struttura del filato e del tessuto e dai trattamenti superficiali. L’idrofobicità della fibra non implica impermeabilità del capo.",
+        "en": "Liquid wicking also depends on fibre geometry, yarn and fabric structure and surface treatments. Fibre hydrophobicity does not imply a waterproof garment."
+      },
+      "references": [
+        {
+          "sourceId": "comfort",
+          "locator": "§4.3.1, moisture absorption and transmission. §5.1, polyester [36], wicking and cross-sections [158–161]"
+        }
+      ],
+      "verificationStatus": "passage-checked"
+    },
+    {
+      "id": "comfort-wicking",
+      "fiberIds": [
+        "cotton",
+        "polyamide"
+      ],
+      "propertyId": "wicking",
+      "level": "fabric",
+      "evidenceType": "measured",
+      "description": {
+        "it": "Nei campioni esaminati, una minore quota di cotone tendeva a favorire il trasporto capillare del liquido, senza un analogo miglioramento della permeabilità all’aria.",
+        "en": "In the samples tested, lower cotton content tended to favour liquid wicking without a corresponding improvement in air permeability."
+      },
+      "conditions": {
+        "it": "Otto tessuti a saia 2/2 di cotone, nylon e loro miscele, con filati Ne 20 e Ne 30. La maggiore risalita longitudinale è stata osservata nel campione 50/50 Ne 20.",
+        "en": "Eight 2/2 twill fabrics in cotton, nylon and blends with Ne 20 and Ne 30 yarns. The highest longitudinal rise was observed in the Ne 20 50/50 sample."
+      },
+      "limitations": {
+        "it": "Conta anche il titolo del filato. La tendenza non implica una relazione monotona né si estende a tutte le poliammidi.",
+        "en": "Yarn count also matters. The trend does not imply a monotonic relationship or extend to all polyamides."
+      },
+      "references": [
+        {
+          "sourceId": "adamu",
+          "locator": "Results and discussion, Figs. 2–3 (wicking), Fig. 5 (air permeability), conclusions"
+        },
+        {
+          "sourceId": "comfort",
+          "locator": "§5.1 Adamu & Gao [164]"
+        }
+      ],
+      "verificationStatus": "passage-checked"
+    },
+    {
+      "id": "plated-air-permeability",
+      "fiberIds": [
+        "cotton",
+        "polyester"
+      ],
+      "propertyId": "air-permeability",
+      "level": "fabric",
+      "evidenceType": "measured",
+      "description": {
+        "it": "Nelle serie provate la permeabilità all’aria aumentava al crescere della massa lineare delle fibre di poliestere.",
+        "en": "Air permeability increased with polyester fibre linear density in the tested series."
+      },
+      "conditions": {
+        "it": "Dieci maglie rasate vanisé con cotone cardato o pettinato all’esterno e poliestere all’interno, fibre di poliestere da 1,1 a 3,3 dtex.",
+        "en": "Ten plated single jersey knits with carded or combed cotton on the outside and polyester on the inside, with polyester fibres from 1.1 to 3.3 dtex."
+      },
+      "limitations": {
+        "it": "Le sole percentuali in etichetta non identificano la struttura o la massa lineare delle fibre e non consentono di applicare il risultato al capo.",
+        "en": "Label percentages alone do not identify the structure or fibre linear density and cannot establish that the result applies to the garment."
+      },
+      "references": [
+        {
+          "sourceId": "plated",
+          "locator": "Fabric preparation, Table 2. Air permeability, Fig. 3 and Table 6"
+        }
+      ],
+      "verificationStatus": "passage-checked"
+    },
+    {
+      "id": "denim-residual-growth",
+      "fiberIds": [
+        "cotton",
+        "elastane"
+      ],
+      "propertyId": "residual-growth",
+      "level": "yarn",
+      "evidenceType": "measured",
+      "description": {
+        "it": "Nelle prove cicliche il filato a doppia anima ha mostrato una deformazione plastica inferiore rispetto al filato con sola anima di elastan.",
+        "en": "Under cyclic loading the dual-core yarn showed less plastic deformation than the single elastane core yarn."
+      },
+      "conditions": {
+        "it": "Filato rivestito in cotone con doppia anima elastan/T400 e rapporti di stiro rispettivamente di 3,8 e 1,2.",
+        "en": "Cotton-covered dual-core elastane/T400 yarn with respective draft ratios of 3.8 and 1.2."
+      },
+      "limitations": {
+        "it": "T400 è un componente distinto dall’elastan e dal PET ordinario. La composizione dei jeans H&M non documenta questa struttura né il recupero del capo.",
+        "en": "T400 is distinct from elastane and ordinary PET. The H&M jeans composition establishes neither this construction nor garment recovery."
+      },
+      "references": [
+        {
+          "sourceId": "denim",
+          "locator": "§3.5, Table 5, plastic deformation. §4 Conclusions"
+        }
+      ],
+      "verificationStatus": "passage-checked"
+    },
+    {
+      "id": "durability-price-durability",
+      "fiberIds": [],
+      "propertyId": "price-durability",
+      "level": "garment",
+      "evidenceType": "reported-result",
+      "description": {
+        "it": "Nel campione studiato il prezzo di vendita da solo non consentiva di prevedere la durata fisica.",
+        "en": "Retail price alone did not predict physical durability in the study sample."
+      },
+      "conditions": {
+        "it": "Magliette e jeans commerciali valutati con più prove.",
+        "en": "Commercial T-shirts and jeans assessed using multiple tests."
+      },
+      "limitations": {
+        "it": "Non stima la vita utile o la convenienza di un singolo capo.",
+        "en": "Does not estimate the lifespan or value for money of an individual garment."
+      },
+      "references": [
+        {
+          "sourceId": "durability",
+          "locator": "Abstract, final paragraph on retail price"
+        }
+      ],
+      "verificationStatus": "passage-checked",
+      "categoryIds": [
+        "tshirt",
+        "jeans"
+      ]
+    },
+    {
+      "id": "eu-elastane-recovery",
+      "fiberIds": [
+        "elastane"
+      ],
+      "propertyId": "elastic-recovery",
+      "level": "fiber",
+      "evidenceType": "regulatory-definition",
+      "description": {
+        "it": "La definizione normativa dell’elastan richiede che la fibra recuperi rapidamente e in larga misura la lunghezza iniziale dopo il rilascio.",
+        "en": "The regulatory definition of elastane requires the fibre to return rapidly and substantially to its initial length after release."
+      },
+      "conditions": {
+        "it": "Fibra elastomerica con almeno l’85% in massa di poliuretano segmentato, allungata fino al triplo della lunghezza iniziale e poi rilasciata.",
+        "en": "Elastomeric fibre containing at least 85% segmented polyurethane by mass, stretched to three times its original length and then released."
+      },
+      "limitations": {
+        "it": "È un criterio di denominazione della fibra. Non misura il recupero elastico del tessuto o dei jeans.",
+        "en": "This is a fibre naming criterion. It does not measure elastic recovery of the fabric or jeans."
+      },
+      "references": [
+        {
+          "sourceId": "eu",
+          "locator": "Reg. (EU) 1007/2011, Annex I, No 43"
+        }
+      ],
+      "verificationStatus": "passage-checked"
+    }
+  ]
+}
